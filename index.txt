@@ -2,7 +2,7 @@ vCard - Personal Portfolio
 
 # sidebar
 
-alt = Anastasia Stakich Headshot
+alt = A young caucasian woman smiles and looks directly into the camera. She wears dark brown square-rimmed glasses and a beige sweater with a folded down collar.
 Anastasia Stakich
 Science & healthcare communicator
 
