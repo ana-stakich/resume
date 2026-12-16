@@ -886,6 +886,8 @@ main {
   line-height: 1.6;
 }
 
+.timeline-text + .timeline-text { margin-top: 6px; }
+
 .timeline-text a[href="https://ticknet.ca/"] {
   color: #000080;
   text-decoration: underline;
